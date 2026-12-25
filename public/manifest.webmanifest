@@ -1,0 +1,18 @@
+{
+  "name": "PaperCraft — Offline Question Paper Designer",
+  "short_name": "PaperCraft",
+  "description": "100% offline question paper & exam PDF designer with subject sections, MCQ/Multiple Correct/Numerical types, KaTeX math formulas, OMR sheet, and multi-set paper code generator with combined or separate answer keys.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F2EE",
+  "theme_color": "#1E3A5F",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
